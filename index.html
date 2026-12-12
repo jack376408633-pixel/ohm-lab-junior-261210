@@ -249,12 +249,18 @@
 }
 
 </style>
+<style id="learning-coach-style">
+/* Learning coach v2: scoped styles, original simulator remains intact. */
+#coach{margin:34px 0 42px;display:grid;gap:24px;min-width:0}#coach section{min-width:0;scroll-margin-top:18px}.coach-intro{padding:22px 26px;background:var(--green-pale);border:1px solid #c9e6d9;border-radius:15px;display:grid;gap:8px}.coach-intro h2,.coach-panel h2{font-size:1.45rem;line-height:1.45}.coach-intro p,.coach-muted{color:var(--muted);font-size:.88rem;line-height:1.7}.coach-panel{padding:24px;background:#fff;border:1px solid var(--line);border-radius:16px;display:grid;gap:15px}.coach-panel>h2{display:flex;align-items:center;gap:9px}.coach-overview{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:8px 0 14px}.coach-overview>div{min-width:0;display:grid;gap:4px;background:#f4f8f6;border-radius:12px;padding:12px 15px}.coach-overview small,.coach-overview span{font-size:.78rem;color:var(--muted);overflow-wrap:anywhere}.coach-overview strong{font-size:1.65rem;color:var(--green);font-variant-numeric:tabular-nums}.coach-grid,.coach-report-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:13px}.coach-topic,.coach-report-item{min-width:0;border:1px solid var(--line);padding:14px;border-radius:12px;display:grid;align-content:start;gap:9px;overflow-wrap:anywhere}.coach-topic.risk{border-left:4px solid #c57532}.coach-topic.good{border-left:4px solid var(--green)}.coach-topic.watch{border-left:4px solid #b8a060}.coach-line{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px 10px}.coach-line h3{font-size:1rem;line-height:1.45}.coach-state{font-size:.76rem;background:#edf3f0;border-radius:6px;padding:3px 7px;color:#49685c;max-width:100%;overflow-wrap:anywhere}.coach-topic.risk .coach-state{background:var(--orange-pale);color:var(--orange)}.coach-topic details{font-size:.84rem;line-height:1.8}.coach-topic details summary{cursor:pointer;color:var(--green-dark);font-weight:600;min-height:42px;display:list-item;align-content:center}.coach-topic details p{margin:5px 0}.coach-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:11px;align-items:center}.coach-btn{border:1px solid #c8dcd2;background:#f6faf8;border-radius:9px;padding:9px 14px;min-height:44px;max-width:100%;color:var(--green-dark);font-size:.9rem;font-weight:600;white-space:normal;text-align:center}.coach-btn.primary{background:var(--green);border-color:var(--green);color:white}.coach-btn:hover{filter:brightness(.96)}.coach-lesson{background:#eff6f2;border:1px solid #dcebe2;border-radius:11px;padding:15px;margin:10px 0;display:grid;gap:6px;font-size:.91rem}.coach-question{font-size:1.12rem;line-height:1.65;margin:10px 0}.coach-choices{display:grid;gap:8px}.coach-option{display:flex;align-items:center;text-align:left;gap:10px;border:1px solid #d9e6e0;border-radius:10px;background:#fff;padding:10px 13px;min-height:48px;overflow-wrap:anywhere;line-height:1.6}.coach-option span{flex:0 0 28px;text-align:center;border-radius:6px;background:#eaf2ef;color:var(--green-dark)}.coach-option.is-correct{background:#e8f5ed;border-color:#74b99b}.coach-option.is-wrong{background:#fff1e7;border-color:#dfa577}.coach-option:disabled{opacity:1}.coach-feedback{margin-top:12px;padding:13px 15px;background:#eaf6ef;border-radius:10px;color:#215e47;line-height:1.7}.coach-feedback.wrong{background:#fff2e6;color:#85501f}.coach-result{font-size:1.08rem;font-weight:650;color:var(--green-dark);margin:12px 0}.coach-note-label{display:block;margin-top:13px;font-weight:600;font-size:.9rem}#coach-note{width:100%;font:inherit;font-size:16px;padding:10px;min-height:96px;border:1px solid #b9d2c7;border-radius:9px;resize:vertical;color:var(--ink);margin-top:7px}.coach-report-item p{font-size:.88rem}.coach-nav-link{display:inline-flex;align-items:center}.coach-quick-link{display:inline-flex;align-items:center;min-height:44px;color:var(--green-dark);font-weight:650;text-decoration:underline;text-underline-offset:3px;margin-top:7px}.coach-disclaimer{font-size:.8rem;color:var(--muted)}@media(max-width:760px){.coach-intro,.coach-panel{padding:17px 15px}.coach-grid,.coach-report-grid{grid-template-columns:minmax(0,1fr)}.coach-overview>div{padding:9px 8px}.coach-overview strong{font-size:1.35rem}.coach-panel h2,.coach-intro h2{font-size:1.22rem}.coach-actions{gap:7px}.coach-btn{padding:9px 11px}.site-header nav .coach-nav-link{display:none}}@media(max-width:350px){.coach-overview{grid-template-columns:minmax(0,1fr);gap:6px}.coach-overview>div{grid-template-columns:1fr auto;align-items:center}.coach-overview span{grid-column:1/-1}.coach-actions .coach-btn{width:100%}}@media print{#coach{display:none!important}body.coach-print main>section,body.coach-print main>#coach>section,body.coach-print main>#coach>.coach-intro{display:none!important}body.coach-print main>#coach,body.coach-print main>#coach>#coach-report{display:block!important}body.coach-print #coach{margin:0}body.coach-print #coach-report{padding:0;border:0}body.coach-print .coach-print-hide{display:none!important}body.coach-print .coach-report-grid{display:block}body.coach-print .coach-report-item{break-inside:avoid;page-break-inside:avoid;margin:7px 0;padding:9px}body.coach-print .coach-overview{grid-template-columns:repeat(3,1fr)}body.coach-print .coach-overview strong{color:#111}body.coach-print .coach-lesson{break-inside:avoid}}
+
+#coach-copy-box{margin-top:12px}#coach-copy-text{display:block;width:100%;font:inherit;font-size:16px;border:1px solid var(--line);border-radius:9px;padding:10px;margin-top:5px;resize:vertical}#coach-copy-box label{font-size:.85rem;color:var(--muted)}
+</style>
 </head>
 <body>
   <a class="skip-link" href="#guide">跳到引导实验</a>
   <header class="site-header">
     <a class="brand" href="#" aria-label="电路小实验室首页"><span class="brand-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M13.5 2.5 5 13h6l-.5 8.5L19 11h-6z"/></svg></span><span>电路小实验室<small>让物理，看得见</small></span></a>
-    <nav aria-label="页面导航"><a href="#guide">引导实验</a><a href="#lab" class="nav-lab">实验台</a><a href="#challenge">答题</a><a href="#notes">速记卡</a></nav>
+    <nav aria-label="页面导航"><a href="#guide">引导实验</a><a href="#lab" class="nav-lab">实验台</a><a href="#challenge">答题</a><a href="#notes">速记卡</a><a class="coach-nav-link" href="#coach">学习中心</a></nav>
     <span class="grade-tag">初中物理</span>
   </header>
   <main>
@@ -264,7 +270,7 @@
     </section>
 
     <section id="guide" class="guided-section" aria-labelledby="guide-title">
-      <div class="section-heading"><div><h2 id="guide-title">引导实验</h2><p>从生活里的通行路线，走到真正的电路。</p></div></div>
+      <div class="section-heading"><div><h2 id="guide-title">引导实验</h2><a href="#coach-practice" class="coach-quick-link">回变式训练 →</a><p>从生活里的通行路线，走到真正的电路。</p></div></div>
       <nav id="guide-nav" class="guide-nav" aria-label="选择引导实验"></nav>
       <div id="guide-panel" class="guide-panel"></div>
     </section>
@@ -274,7 +280,7 @@
 
       <div id="circuit-panel" role="tabpanel" aria-labelledby="tab-single" class="lab-grid">
         <div class="bench">
-          <div class="bench-heading"><div><h2>电路实验台</h2><p id="mode-description">一条通路，一个电阻。先从最简单的开始。</p></div><span class="circuit-status" id="circuit-status">回路已接通</span></div>
+          <div class="bench-heading"><div><h2>电路实验台</h2><a href="#coach-practice" class="coach-quick-link">回变式训练 →</a><p id="mode-description">一条通路，一个电阻。先从最简单的开始。</p></div><span class="circuit-status" id="circuit-status">回路已接通</span></div>
           <div class="circuit-stage" id="circuit-stage"><svg id="circuit" viewBox="0 0 680 355" role="img" aria-labelledby="circuit-title circuit-description"></svg></div>
           <div class="animation-legend"><span><i class="moving-dot" aria-hidden="true"></i>小点示意电流方向：电源正极到负极</span><button class="text-button" id="animation-toggle" type="button" aria-pressed="false">暂停动画</button></div>
           <div class="readouts" aria-label="实时读数"><div class="readout current-readout"><span>总电流 <i>I</i></span><strong><span id="total-current">0.60</span><small>A</small></strong></div><div class="readout"><span>电阻组等效电阻 <i>R</i><sub>总</sub></span><strong><span id="total-resistance">10</span><small>Ω</small></strong></div><div class="readout"><span>电源电压 <i>U</i></span><strong><span id="supply-voltage">6</span><small>V</small></strong></div></div>
@@ -297,13 +303,20 @@
 
     <section class="experiments-section" aria-labelledby="experiments-title"><div class="section-heading"><div><div class="section-kicker">不知道从哪里开始？</div><h2 id="experiments-title">跟着做，发现规律</h2></div><span>点一个实验，自动摆好电路</span></div><div class="experiment-grid"><button class="experiment-card" id="preset-voltage" type="button"><span class="experiment-icon orange"><svg viewBox="0 0 30 30" aria-hidden="true"><path d="m17 3-10 13h8l-2 11 10-15h-8z"/></svg></span><span><strong>电压加倍，电流呢？</strong><small>固定 10 Ω，对比 6 V 和 12 V。</small><b>开始探索</b></span></button><button class="experiment-card" id="preset-series" type="button"><span class="experiment-icon green"><svg viewBox="0 0 30 30" aria-hidden="true"><path d="M1 15h3m8 0h6m8 0h3M4 10h8v10H4zm14 0h8v10h-8z"/></svg></span><span><strong>串联：电压怎么分？</strong><small>10 Ω 和 20 Ω，谁分到的更多？</small><b>开始探索</b></span></button><button class="experiment-card" id="preset-parallel" type="button"><span class="experiment-icon purple"><svg viewBox="0 0 30 30" aria-hidden="true"><path d="M1 15h5m18 0h5M6 15V7h4m10 0h4v16h-4m-10 0H6v-8M10 4h10v6H10zm0 16h10v6H10z"/></svg></span><span><strong>并联：电流走哪条路？</strong><small>同样的电压，哪条支路电流更大？</small><b>开始探索</b></span></button></div></section>
 
-    <section class="challenge-section" id="challenge" aria-labelledby="challenge-title"><div class="challenge-intro"><h2 id="challenge-title">基础答题</h2><p>用原来的 6 道题<br>练习读数与计算。</p><div class="quiz-progress-track" aria-hidden="true"><span id="quiz-progress-fill"></span></div><span id="quiz-progress-label">已完成 0 / 6 题</span></div><div class="quiz-card" id="quiz-card"></div></section>
+    <section class="challenge-section" id="challenge" aria-labelledby="challenge-title"><div class="challenge-intro"><h2 id="challenge-title">基础答题</h2><a class="coach-quick-link" href="#coach-diagnosis-section">查看知识诊断 →</a><p>用原来的 6 道题<br>练习读数与计算。</p><div class="quiz-progress-track" aria-hidden="true"><span id="quiz-progress-fill"></span></div><span id="quiz-progress-label">已完成 0 / 6 题</span></div><div class="quiz-card" id="quiz-card"></div></section>
 
     <section id="concept" class="guided-section" aria-labelledby="concept-title">
-      <div class="section-heading"><div><h2 id="concept-title">认知测试</h2><p>换一种问法，试着说出电流变化的原因。</p></div></div>
+      <div class="section-heading"><div><h2 id="concept-title">认知测试</h2><a class="coach-quick-link" href="#coach-diagnosis-section">查看知识诊断 →</a><p>换一种问法，试着说出电流变化的原因。</p></div></div>
       <div id="concept-card" class="concept-card"></div>
     </section>
 
+
+<div id="coach" aria-label="个性化学习中心">
+  <div class="coach-intro"><h2>学习中心 · 从做题到真正理解</h2><p>完成基础答题和认知测试后，查看知识漏洞、做针对性变式，再把学习过程交给家长回顾。</p><div class="coach-actions"><a href="#challenge" class="coach-btn">做基础题</a><a href="#concept" class="coach-btn">做认知题</a><a href="#coach-diagnosis-section" class="coach-btn primary">看知识诊断</a><a href="#coach-report" class="coach-btn">家长报告</a></div><p id="coach-storage" class="coach-disclaimer" role="status">学习记录保存在当前浏览器。</p></div>
+  <section id="coach-diagnosis-section" class="coach-panel" aria-labelledby="coach-diagnosis-title"><h2 id="coach-diagnosis-title" tabindex="-1">01　知识漏洞诊断</h2><div id="coach-diagnosis"></div></section>
+  <section id="coach-practice" class="coach-panel" aria-labelledby="coach-practice-title"><h2 id="coach-practice-title" tabindex="-1">02　针对性变式训练</h2><div id="coach-practice-body"></div></section>
+  <section id="coach-report" class="coach-panel" aria-labelledby="coach-report-title"><h2 id="coach-report-title" tabindex="-1">03　家长学习报告</h2><div id="coach-report-body"></div></section>
+</div>
     <section id="notes" class="notes-section" aria-labelledby="notes-title"><div class="section-heading"><div><div class="section-kicker">理解以后，再记公式</div><h2 id="notes-title">一张卡片，记住区别</h2></div><button type="button" id="print-notes" class="secondary-button">打印速记卡</button></div><div class="notes-table-wrap"><table class="notes-table"><thead><tr><th scope="col">比较什么</th><th scope="col"><span class="ink-current">串联</span> · 一条路</th><th scope="col"><span class="ink-purple">并联</span> · 多条路</th></tr></thead><tbody><tr><th scope="row">电流</th><td><strong>I = I₁ = I₂</strong><span>电流处处相等</span></td><td><strong>I = I₁ + I₂</strong><span>干路电流等于各支路电流之和</span></td></tr><tr><th scope="row">电压</th><td><strong>U = U₁ + U₂</strong><span>总电压由各电阻分担</span></td><td><strong>U = U₁ = U₂</strong><span>各支路两端电压相等</span></td></tr><tr><th scope="row">总电阻</th><td><strong>R总 = R₁ + R₂</strong><span>比其中任何一个电阻都大</span></td><td><strong>1/R总 = 1/R₁ + 1/R₂</strong><span>比其中任何一个电阻都小</span></td></tr><tr><th scope="row">怎么分配</th><td><strong>电阻越大，分得电压越大</strong><span>只有电阻相等时，才平均分压</span></td><td><strong>电阻越小，支路电流越大</strong><span>只有电阻相等时，才平均分流</span></td></tr></tbody></table></div><div class="memory-note"><strong>记住前提</strong><span>电阻不变时，I 与 U 成正比；电压不变时，I 与 R 成反比。对同一个电阻使用公式，不能把不同位置的 U、I、R 混在一起。</span></div><p class="print-model-note">以上关系适用于回路闭合、两电阻均接入的理想电路。基本公式：I = U/R，U = IR，R = U/I（I ≠ 0）。</p></section>
   </main>
   <footer><a class="footer-brand" href="#">电路小实验室</a><p>理想电源、理想导线、温度不变的定值电阻。<br>小点仅示意规定的电流方向；动画速度不代表电子的真实速度。</p><span>好奇心，是最好的开关。</span></footer>
@@ -583,9 +596,9 @@ function renderQuiz() {
   $('quiz-progress-label').textContent = `已完成 ${completed} / ${challenges.length} 题`;
   if (quiz.index >= challenges.length) {
     const score = quiz.answers.filter((answer,i) => answer === challenges[i].answer).length;
-    $('quiz-card').innerHTML = `<div class="quiz-finish"><div class="finish-icon" aria-hidden="true">✦</div><h3>这一轮，你答对了 ${score} / 6 题。</h3><p>${score === 6 ? '全部掌握！试试自己调整两个不同的电阻，先算结果，再用实验台验证。' : '把错题里的电路放到实验台，调一调再做一遍，变化就更好理解了。'}</p><p><strong>串联：电流相等，电压分担。<br>并联：电压相等，电流分路。</strong></p><div class="quiz-actions"><button class="secondary-button" id="quiz-lab-return" type="button">回实验台探索</button><button class="primary-button" id="quiz-restart" type="button">重新挑战</button></div></div>`;
+    $('quiz-card').innerHTML = `<div class="quiz-finish"><div class="finish-icon" aria-hidden="true">✦</div><h3>这一轮，你答对了 ${score} / 6 题。</h3><p>${score === 6 ? '本轮基础题全部答对！继续做认知测试和变式，检验能否迁移。' : '把错题里的电路放到实验台，调一调再做一遍，变化就更好理解了。'}</p><p><strong>串联：电流相等，电压分担。<br>并联：电压相等，电流分路。</strong></p><div class="quiz-actions"><button class="secondary-button" id="quiz-lab-return" type="button">回实验台探索</button><button class="primary-button" id="quiz-restart" type="button">重新挑战</button><a class="coach-quick-link" href="#coach-diagnosis-section">看错因与变式 →</a></div></div>`;
     $('quiz-lab-return').addEventListener('click',goToLab);
-    $('quiz-restart').addEventListener('click',() => { quiz = { index:0,answers:Array(challenges.length).fill(null) }; persist(); renderQuiz(); });
+    $('quiz-restart').addEventListener('click',() => { coach.restart("basic"); quiz = { index:0,answers:Array(challenges.length).fill(null) }; persist(); renderQuiz(); });
     return;
   }
   const q = challenges[quiz.index];
@@ -593,11 +606,250 @@ function renderQuiz() {
   const answered = chosen !== null;
   const correct = chosen === q.answer;
   $('quiz-card').innerHTML = `<div class="quiz-top"><span>${q.tag}</span><span>${String(quiz.index+1).padStart(2,'0')} / 06</span></div><h3 id="quiz-question">${q.question}</h3><div class="quiz-options" aria-labelledby="quiz-question">${q.options.map((option,index) => `<button class="quiz-option ${answered && index===q.answer ? 'correct' : answered && index===chosen ? 'wrong' : ''}" type="button" data-answer="${index}" ${answered ? 'disabled' : ''}><span>${String.fromCharCode(65+index)}</span>${option}${answered && index===q.answer ? '<span aria-label="正确答案">✓</span>' : ''}</button>`).join('')}</div>${answered ? `<div class="quiz-feedback ${correct ? '' : 'wrong'}" role="status"><strong>${correct ? '答对了！' : `这题的正确答案是 ${q.options[q.answer]}。`}</strong>${q.explanation}</div>` : '<div class="quiz-feedback" role="status" hidden></div>'}<div class="quiz-actions"><button type="button" id="quiz-load" class="secondary-button">放到实验台验证</button><button type="button" id="quiz-next" class="primary-button" ${answered ? '' : 'disabled'}>${quiz.index === challenges.length-1 ? '查看结果' : '下一题'}</button></div>`;
-  document.querySelectorAll('[data-answer]').forEach(button => button.addEventListener('click',() => { quiz.answers[quiz.index] = Number(button.dataset.answer); persist(); renderQuiz(); $('quiz-next').focus({preventScroll:true}); }));
+  document.querySelectorAll('[data-answer]').forEach(button => button.addEventListener('click',() => { quiz.answers[quiz.index] = Number(button.dataset.answer); coach.record("basic",quiz.index,quiz.answers[quiz.index]); persist(); renderQuiz(); $('quiz-next').focus({preventScroll:true}); }));
   $('quiz-load').addEventListener('click',() => loadExperiment(q.state,'题目中的电路已放到实验台，可以继续拖动滑块验证。'));
   $('quiz-next').addEventListener('click',() => { if (quiz.answers[quiz.index] === null) return; quiz.index++; persist(); renderQuiz(); });
 }
 
+const coach = (function learningCoach(basic,concept,baseAnswers,loadLab){
+  "use strict";
+  const KEY="ohm-lab-coach-v2", $=id=>document.getElementById(id);
+  const topics=[
+    {id:"formula",name:"欧姆定律与公式对应",lesson:"先找同一个电阻两端的电压 U 和通过它的电流 I。I=U/R；求 R 用 U/I，求 U 用 IR。不能把不同位置的量混用。",example:"8 V 加在 4 Ω 电阻两端，I=8÷4=2 A；反过来 8÷2=4 Ω。",ask:"如果只知道总电压，能否直接除以串联中某一个电阻？为什么？",lab:{mode:"single",u:8,r1:4,r2:20}},
+    {id:"variables",name:"控制变量与正反比",lesson:"比较前先圈出不变的条件。R 不变时，U 加倍，I 加倍；U 不变时，R 加倍，I 减半。两个量同时变时必须重新计算。",example:"6 V、10 Ω 时为 0.6 A；同时改成 12 V、20 Ω，仍为 0.6 A。",ask:"判断电流和电压的关系，为什么一定要说明电阻不变？",lab:{mode:"single",u:6,r1:10,r2:20}},
+    {id:"seriesI",name:"串联电流与完整通路",lesson:"串联只有一条完整通路，稳态电流处处相等。总电阻相加；电阻不会把电流消耗掉。",example:"5 Ω 与 15 Ω 串联接 10 V：总电阻 20 Ω，两处电流均为 0.5 A。",ask:"电阻较大的地方电流会不会更小？如果两处不同，电荷会怎样？",stage:"wire",lab:{mode:"series",u:10,r1:5,r2:15}},
+    {id:"seriesU",name:"串联分压与局部量",lesson:"先求串联总电流，再用 U₁=IR₁、U₂=IR₂；各段电压之和等于电源电压。只有电阻相等才平分。",example:"10 V、5 Ω 与 15 Ω 串联：I=0.5 A，两段电压为 2.5 V、7.5 V。",ask:"为何串联中大电阻分得更多电压，却没有更大的电流？",lab:{mode:"series",u:10,r1:5,r2:15}},
+    {id:"parallelI",name:"并联分流与干路电流",lesson:"并联支路两端电压相同。先分别用 I=U/R，再把支路电流相加得到干路电流。电源不是固定提供一份电流让支路分。",example:"12 V 并联 12 Ω 和 6 Ω：各支路 1 A、2 A，干路 3 A。",ask:"并联中电阻较小的支路为何电流较大？干路与支路有什么关系？",lab:{mode:"parallel",u:12,r1:12,r2:6}},
+    {id:"equivalent",name:"并联等效电阻与通路数量",lesson:"区别电阻器的数量与整个电路的等效电阻。串联增加同一路上的阻碍；并联增加可通行的路。在固定正电压下，任何有限正电阻的新并联支路都会增加总电流，降低总电阻。",example:"6 V、10 Ω 时为 0.6 A；再并联 10000 Ω 后为 0.6006 A，等效电阻约 9.99001 Ω。",ask:"为什么多一个电阻器，却可能让整体更容易通过电流？",stage:"conductance"},
+    {id:"branch",name:"并联支路与干路的独立变化",lesson:"在理想电源电压固定、各原支路电阻不变时，接通或拆除其他支路，不改变原支路电流；变化的是干路总电流。水管类比也要求压差固定、每根管阻力不变。",example:"6 V 下三根 10 Ω 支路，每根 0.6 A。拆一根后剩下每根仍 0.6 A，干路从 1.8 A 降至 1.2 A。",ask:"如果水泵不再保持同样的压差，还能断言每根原水管流量不变吗？",stage:"remove"},
+    {id:"open",name:"开路与闭合回路",lesson:"电源有电压不等于有电流。没有完整回路时，总电流为零；理想开路等效电阻为无穷大。短路恰好相反。",example:"6 V 电源接断开的开关：回路 I=0。闭合后若接 10 Ω，I=0.6 A。",ask:"开关断开时，电流为零能否说明电源电压也为零？",stage:"connect"}
+  ];
+  const topicBy=Object.fromEntries(topics.map(t=>[t.id,t]));
+  const oldMap={
+    basic:[
+      ["formula",["","公式倒置：可能把 R/U 当成 I。","运算关系混淆：可能把 U×R 当成 I。"]],
+      ["variables",["忽略电压改变，可能把电流看作固定值。","","正反比方向混淆：电阻不变时，电流与电压同向变化。"]],
+      ["variables",["忽略电阻改变或未重新计算。","正反比方向混淆：电压固定时，电阻增大应使电流减小。",""]],
+      ["seriesI",["局部量混淆：可能把电源电压分别加在每个串联电阻上。","","通路关系混淆：串联稳态电流不能分别分配。"]],
+      ["seriesU",["对象对应错误：可能求的是 10 Ω 两端电压。","平均分配误解：不等电阻不能平均分压。",""]],
+      ["parallelI",["拓扑混淆：可能按串联总电阻计算。","","支路阻值或相加关系错误：需分别算支路后再求和。"]]
+    ],
+    concept:[
+      ["equivalent",["","把电阻器数量与总电阻混为一谈。","把很小的新增电流当作严格等于零。"]],
+      ["branch",["固定总量误解：误把干路电流视作固定分配额度。","","把干路的变化错误套用到单条支路。"]],
+      ["equivalent",["没有区分串联增加阻碍与并联增加通路。","串并联作用方向颠倒。",""]],
+      ["open",["","把开路和零电阻（理想短路）混淆。","误认为有电压就必然有电流。"]],
+      ["branch",["固定总量误解：误以为并联抢走原支路电流。","","把新增支路电流加到了原支路上。"]]
+    ]
+  };
+  const v=(id,topic,level,question,options,answer,why,causes)=>({id,topic,level,question,options,answer,why,causes});
+  const bank=[
+    v("f1","formula","near","9 V 加在 3 Ω 的电阻两端，电流是多少？",["27 A","3 A","0.33 A"],1,"I=9÷3=3 A。",["将 U×R 误作 I。","","可能倒置 U/R。"]),
+    v("f2","formula","near","某电阻两端 12 V，通过 2 A 电流，其阻值是多少？",["6 Ω","24 Ω","0.167 Ω"],0,"R=U/I=12÷2=6 Ω。",["","公式变形错误。","可能倒置 U/I。"]),
+    v("f3","formula","transfer","串联电路电源 12 V，某一只电阻两端 4 V，电流 0.5 A。该电阻多大？",["24 Ω","2 Ω","8 Ω"],2,"用这只电阻的局部电压 4 V，而不是电源总电压：R=4÷0.5=8 Ω。",["误用总电压。","公式变形错误。",""]),
+    v("v1","variables","near","电阻不变，电压由 4 V 增为 12 V，电流怎样变？",["原来的 1/3","不变","原来的 3 倍"],2,"R 不变，I 与 U 成正比。",["正反比方向混淆。","遗漏变化条件。",""]),
+    v("v2","variables","near","电压不变，电阻由 6 Ω 增为 18 Ω，电流怎样变？",["原来的 1/3","原来的 3 倍","不变"],0,"U 不变，I 与 R 成反比。",["","正反比方向混淆。","遗漏变化条件。"]),
+    v("v3","variables","transfer","原来 4 V、5 Ω；后来 8 V、10 Ω。电流如何变化？",["加倍","不变","减半"],1,"分别计算 4/5=0.8 A、8/10=0.8 A；两量同时变，不能只看其中一个。",["只看电压。","","只看电阻。"]),
+    v("si1","seriesI","near","4 Ω 和 8 Ω 串联接在 6 V 电源上，两处电流分别是？",["1.5 A、0.75 A","0.5 A、0.5 A","0.5 A、0.25 A"],1,"R总=12 Ω，I=0.5 A。只有一条通路，两处相同。",["把总电压错当成各段电压。","","误认为电流会减少。"]),
+    v("si2","seriesI","near","理想串联电路中，一只灯泡前测得 0.3 A，通过灯泡后呢？",["小于 0.3 A","大于 0.3 A","等于 0.3 A"],2,"稳态串联电流处处相等，灯泡消耗能量而不是电荷流量。",["电流被用掉的误解。","认为电阻能增加电流。",""]),
+    v("si3","seriesI","transfer","10 V 电源上原有 10 Ω，再串联 15 Ω 后，原电阻中的电流如何变？",["从 1 A 降到 0.4 A","始终 1 A","升到 2.5 A"],0,"串联总阻值 25 Ω，整条路电流 10÷25=0.4 A。",["","误套并联支路独立性。","串联阻力变化方向错误。"]),
+    v("su1","seriesU","near","3 Ω 和 9 Ω 串联接 12 V 电源，9 Ω 两端电压是多少？",["6 V","9 V","3 V"],1,"I=12÷12=1 A，9 Ω 两端电压为 9 V。",["误认为平均分压。","","求错对象。"]),
+    v("su2","seriesU","near","两个串联电阻通过同一电流，其中一个阻值是另一个的 2 倍。它两端电压怎样？",["是另一只的一半","一样大","是另一只的 2 倍"],2,"同一 I 下，U=IR，电压和电阻成正比。",["正反比方向混淆。","误认为总是平均分压。",""]),
+    v("su3","seriesU","transfer","两只串联电阻连接 9 V 电源。R₁ 两端是 3 V，R₂ 是 12 Ω。通过 R₁ 的电流是多少？",["0.5 A","0.75 A","0.25 A"],0,"R₂ 电压为 9−3=6 V；I=6÷12=0.5 A，串联两处相同。",["","误用电源总电压。","误把 R₁ 的电压除以 R₂。"]),
+    v("pi1","parallelI","near","8 V 电源并联 4 Ω 和 8 Ω，干路电流是多少？",["0.67 A（约）","2 A","3 A"],2,"各支路 8/4=2 A、8/8=1 A，相加为 3 A。",["按串联总电阻计算。","只计算一条支路。",""]),
+    v("pi2","parallelI","near","同一电源上 5 Ω 与 10 Ω 并联。哪条支路电流更大？",["5 Ω 支路","10 Ω 支路","两支路一样大"],0,"电压相等，电阻越小，电流越大。",["","正反比方向混淆。","将串联电流规律套到并联。"]),
+    v("pi3","parallelI","transfer","干路电流为 0.9 A，两条并联支路之一为 0.2 A。另一条支路电流是多少？",["1.1 A","0.7 A","0.45 A"],1,"干路=两支路之和，所以另一支路 0.9−0.2=0.7 A。",["反向求解时错误相加。","","误认为支路均分。"]),
+    v("e1","equivalent","near","两个 12 Ω 电阻并联后，总电阻是？",["24 Ω","6 Ω","12 Ω"],1,"等阻值并联，等效电阻为 12/2=6 Ω。",["套用串联相加。","","忽略新增通路。"]),
+    v("e2","equivalent","near","10 Ω 与 1000 Ω 并联，等效电阻与 10 Ω 相比怎样？",["略大","完全相同","略小"],2,"有限的新支路总能贡献正电导，R总=10000/1010≈9.901 Ω。",["把器件数量当成等效电阻。","把小量忽略成严格的零。",""]),
+    v("e3","equivalent","transfer","两根相同水管并排连接同一对高低压端，水泵保持同一压差。再并一根相同水管，整体等效水阻如何变？",["减小","增大","不变"],0,"各根流量不变，通路变多，总流量增大，等效水阻减小。",["","把新增通路当成串联障碍。","只考虑单管，未考虑整体。"]),
+    v("b1","branch","near","固定 12 V，原 12 Ω 支路并联接入 6 Ω。原支路电流是多少？",["0.5 A","1 A","3 A"],1,"原支路电压和阻值都不变，仍为 12/12=1 A。",["固定总电流分配误解。","","将干路电流当原支路电流。"]),
+    v("b2","branch","near","6 V 固定，三条 12 Ω 并联支路中断开一条。干路电流由 1.5 A 变为多少？",["1.5 A","0.5 A","1 A"],2,"剩余每条 0.5 A，两条合计 1 A。",["误认为干路电流固定。","把一条支路电流当总电流。",""]),
+    v("b3","branch","transfer","一根水管两端压差固定、阻力不变，再并接一根阻力不同的水管。原水管和总流量怎样？",["原管不变，总量增加","原管减少，总量不变","原管和总量都增加"],0,"固定压差及原管阻力，原流量不变；新增支路流量使总量增加。",["","固定总量误解。","将干路变化错误套用到原支路。"]),
+    v("o1","open","near","12 V 电源接断开的开关和电阻，回路电流是多少？",["12 A","0 A","取决于电阻且不为零"],1,"开关断开，无完整回路，电流为零。",["把电压数值直接当电流。","","忽略完整回路前提。"]),
+    v("o2","open","near","理想开路的等效电阻应如何表示？",["0 Ω","等于任意一个电阻","无穷大"],2,"开路电导为零，理想等效电阻为无穷大。",["开路和短路混淆。","忽略开关状态。",""]),
+    v("o3","open","transfer","两条 6 Ω 支路并联在固定 6 V 理想电源上，各有开关。只断开第一条，第二条和干路电流分别是？",["1 A、1 A","0 A、0 A","1 A、2 A"],0,"第一条开路为零，第二条保持 1 A，干路也降为 1 A。",["","把支路开路误当整个电路开路。","忽略断开的支路。"])
+  ];
+  const byVariant=Object.fromEntries(bank.map(q=>[q.id,q]));
+  const original={basic,concept};
+  const validChoice=x=>Number.isInteger(x)&&x>=0&&x<=2;
+  const day=x=>{const d=new Date(x);return Number.isNaN(+d)?"":`${d.getFullYear()}-${d.getMonth()+1}-${d.getDate()}`;};
+  const now=()=>new Date().toISOString();
+  const blank=()=>({version:2,seq:0,events:[],round:{basic:1,concept:1},concept:{index:0,answers:Array(concept.length).fill(null)},practice:null,notes:{}});
+  let store=blank(), persistent=true, notice="";
+  function validEvent(e){return e&&Number.isInteger(e.n)&&e.n>0&&["basic","concept","variant"].includes(e.source)&&validChoice(e.choice)&&typeof e.at==="string"&&(e.source==="variant"?!!byVariant[e.id]:Number.isInteger(e.id)&&!!original[e.source][e.id]);}
+  function validConcept(c){return c&&Number.isInteger(c.index)&&c.index>=0&&c.index<=concept.length&&Array.isArray(c.answers)&&c.answers.length===concept.length&&c.answers.every(a=>a===null||validChoice(a));}
+  function validPractice(p){return p&&topicBy[p.topic]&&Array.isArray(p.ids)&&p.ids.length===3&&new Set(p.ids).size===3&&p.ids.every(id=>byVariant[id]?.topic===p.topic)&&Number.isInteger(p.index)&&p.index>=0&&p.index<=p.ids.length&&["lesson","question","done"].includes(p.phase)&&(p.phase==="done"?p.index===3:p.index<3)&&(p.choice===null||validChoice(p.choice))&&typeof p.hinted==="boolean"&&typeof p.started==="string";}
+  try{
+    const s=JSON.parse(localStorage.getItem(KEY));
+    if(s?.version===2){
+      store.events=Array.isArray(s.events)?s.events.filter(validEvent).slice(-4000):[];
+      store.seq=Math.max(Number.isSafeInteger(s.seq)&&s.seq>=0?s.seq:0,...store.events.map(e=>e.n),0);
+      for(const k of ["basic","concept"]) if(Number.isInteger(s.round?.[k])&&s.round[k]>0)store.round[k]=s.round[k];
+      if(validConcept(s.concept))store.concept=s.concept;
+      if(validPractice(s.practice))store.practice=s.practice;
+      if(s.notes&&typeof s.notes==="object")for(const t of topics)if(typeof s.notes[t.id]==="string")store.notes[t.id]=s.notes[t.id].slice(0,500);
+    }else if(s!==null){notice="旧的诊断数据格式无法读取，已开启新记录。原版基础题进度不受影响。";}
+    localStorage.setItem(KEY,JSON.stringify(store));
+  }catch(e){persistent=false;notice="本地存储不可读写，当前学习仍可继续；刷新可能丢失记录。";}
+  function save(){
+    try{localStorage.setItem(KEY,JSON.stringify(store));persistent=true;if(notice.startsWith("本地存储"))notice="";}
+    catch(e){persistent=false;notice="本地存储保存失败，当前页面可继续学习；请在关闭前导出报告。";}
+  }
+  function info(e){
+    if(e.source==="variant"){const q=byVariant[e.id];return{topic:q.topic,question:q.question,options:q.options,answer:q.answer,why:q.why,cause:q.causes[e.choice],level:q.level};}
+    const q=original[e.source][e.id], m=oldMap[e.source][e.id];
+    return{topic:m[0],question:q.question,options:q.options,answer:q.answer,why:q.explanation,cause:m[1][e.choice],level:"original"};
+  }
+  const correct=e=>e.choice===info(e).answer;
+  function push(source,id,choice,extras={}){
+    if(!validChoice(choice))return;
+    const e={n:++store.seq,source,id,choice,at:now(),round:source==="variant"?null:store.round[source],hinted:false,...extras};
+    if(!validEvent(e))return;
+    store.events.push(e);if(store.events.length>4000)store.events.splice(0,store.events.length-4000);
+    save();
+  }
+  function record(source,id,choice){
+    if(!store.events.some(e=>e.source===source&&e.round===store.round[source]&&e.id===id))push(source,id,choice);
+    if(source==="concept")store.concept.answers[id]=choice;
+    save();refresh();
+  }
+  function restart(source){
+    store.round[source]++;
+    if(source==="concept")store.concept={index:0,answers:Array(concept.length).fill(null)};
+    save();refresh();
+  }
+  function conceptState(){return{index:store.concept.index,answers:store.concept.answers.slice()};}
+  function syncConcept(index,answers){store.concept={index,answers:answers.slice()};save();}
+  // Preserve original key and import only its visible current-round answers. Unknown historical times are marked imported.
+  const activeBase=store.events.filter(e=>e.source==="basic"&&e.round===store.round.basic);
+  if(activeBase.some(e=>baseAnswers[e.id]!==e.choice))store.round.basic++;
+  baseAnswers.forEach((a,i)=>{if(validChoice(a)&&!store.events.some(e=>e.source==="basic"&&e.round===store.round.basic&&e.id===i))push("basic",i,a,{imported:true});});
+  store.concept.answers.forEach((a,i)=>{if(validChoice(a)&&!store.events.some(e=>e.source==="concept"&&e.round===store.round.concept&&e.id===i))push("concept",i,a,{imported:true});});
+  const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+  const btn=(label,action,attrs="",primary=false)=>`<button type="button" class="coach-btn${primary?" primary":""}" data-coach="${action}" ${attrs}>${label}</button>`;
+  const label=e=>e.source==="basic"?"基础题":e.source==="concept"?"认知题":info(e).level==="transfer"?"迁移题":"变式题";
+  const recentFor=t=>store.events.filter(e=>info(e).topic===t);
+  function assessment(t){
+    const events=recentFor(t.id), originals=events.filter(e=>e.source!=="variant"), variants=events.filter(e=>e.source==="variant");
+    const lastWrong=[...events].reverse().find(e=>!correct(e));
+    const after=variants.filter(e=>correct(e)&&!e.hinted&&e.n>(lastWrong?.n??0));
+    const ids=new Set(after.map(e=>e.id));
+    const transfer=after.some(e=>info(e).level==="transfer");
+    const later=after.some(e=>day(e.at)!==day(after[0]?.at)&&e.n>(after[0]?.n??0));
+    const originalLatest=new Map(originals.map(e=>[e.source+e.id,e]));
+    const originalMiss=[...originalLatest.values()].some(e=>!correct(e));
+    let status="未测",tone="neutral";
+    if(lastWrong){status=ids.size>=2&&transfer?(later?"跨日复练通过":"变式通过·待隔日复测"):"优先补练";tone=ids.size>=2&&transfer?"good":"risk";}
+    else if(events.length){status=ids.size>=2&&transfer?(later?"跨日复练通过":"变式通过·待隔日复测"):originals.length?"初步正确·待迁移":"练习中·证据有限";tone=ids.size>=2&&transfer?"good":"watch";}
+    return{events,originals,variants,lastWrong,ids,transfer,status,tone,originalMiss};
+  }
+  function summary(source){
+    const e=store.events.filter(e=>e.source===source);
+    const first=new Map(),latest=new Map();
+    for(const item of e){if(!first.has(item.id))first.set(item.id,item);latest.set(item.id,item);}
+    const round=e.filter(x=>x.round===store.round[source]);
+    return{first:[...first.values()].filter(correct).length,seen:first.size,total:original[source].length,latest:[...latest.values()].filter(correct).length,current:round.filter(correct).length,currentSeen:round.length};
+  }
+  function priority(){return topics.map(t=>({t,a:assessment(t)})).sort((x,y)=>{const rank=a=>a.tone==="risk"?0:a.tone==="watch"?1:a.tone==="neutral"?2:3;return rank(x.a)-rank(y.a)||((y.a.lastWrong?.n??0)-(x.a.lastWrong?.n??0));});}
+  function diag(){
+    const b=summary("basic"),c=summary("concept");
+    const cards=priority().map(({t,a})=>`<article class="coach-topic ${a.tone}">
+      <div class="coach-line"><h3>${esc(t.name)}</h3><span class="coach-state">${a.status}</span></div>
+      <p class="coach-muted">${a.events.length?`原题记录 ${a.originals.length} 次 · 变式 ${a.variants.length} 次 · 最近错题后独立通过 ${a.ids.size}/3 种`:"还没有作答证据，暂不判断。"}</p>
+      ${a.lastWrong?`<details><summary>最近错题与可能错因</summary><p><strong>${esc(label(a.lastWrong))}：</strong>${esc(info(a.lastWrong).question)}</p><p>选了：${esc(info(a.lastWrong).options[a.lastWrong.choice])}；正确：${esc(info(a.lastWrong).options[info(a.lastWrong).answer])}</p><p>可能原因：${esc(info(a.lastWrong).cause||"需结合复述核实。")}</p></details>`:""}
+      <div class="coach-actions">${btn(a.events.length?"针对性练习":"摸底练习","start",`data-topic="${t.id}"`,true)}</div></article>`).join("");
+    $("coach-diagnosis").innerHTML=`<div class="coach-overview"><div><small>基础题 · 本轮</small><strong>${b.currentSeen?`${b.current}/${b.currentSeen}`:"—"}</strong><span>已答 ${b.currentSeen}/${b.total}</span></div><div><small>认知题 · 本轮</small><strong>${c.currentSeen?`${c.current}/${c.currentSeen}`:"—"}</strong><span>已答 ${c.currentSeen}/${c.total}</span></div><div><small>优先补练</small><strong>${priority().filter(x=>x.a.tone==="risk").length}</strong><span>个知识点</span></div></div>
+      <p class="coach-muted">按实际作答更新。单题失误仅提供可能错因；未做的题不计为错误。变式独立通过需在最近一次错误后答对至少两种不同题，且含迁移题。</p><div class="coach-grid">${cards}</div>`;
+  }
+  function start(topic,skipLesson=false){
+    const ids=bank.filter(q=>q.topic===topic).map(q=>q.id);
+    store.practice={topic,ids,index:0,phase:skipLesson?"question":"lesson",choice:null,hinted:false,started:now()};
+    save();renderPractice();go("coach-practice");
+  }
+  function go(id){$(id).scrollIntoView({block:"start",behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth"});$(id).querySelector("h2")?.focus({preventScroll:true});}
+  function renderPractice(){
+    const root=$("coach-practice-body"),p=store.practice;
+    if(!p){root.innerHTML=`<p>先做原题，系统会按错因推荐补练；也可直接选一个知识点开始。</p><div class="coach-actions">${btn("去看诊断","diagnosis","",true)}</div>`;return;}
+    const t=topicBy[p.topic],q=byVariant[p.ids[p.index]];
+    const head=`<div class="coach-line"><h3>${esc(t.name)}</h3><span class="coach-state">${p.phase==="lesson"?"微讲课":p.phase==="done"?"本轮完成":`第 ${p.index+1} / 3 题`}</span></div>`;
+    if(p.phase==="lesson"){
+      root.innerHTML=`${head}<div class="coach-lesson"><strong>先理解条件</strong><p>${esc(t.lesson)}</p><strong>看一个例题</strong><p>${esc(t.example)}</p></div><p>试着先用自己的话解释，再做三道题。每题可选提示，但提示后的正确不算独立通过。</p><div class="coach-actions">${t.stage?btn("回到对应引导实验","guide",`data-topic="${t.id}"`):""}${t.lab?btn("用实验台验证例题","lab",`data-topic="${t.id}"`):""}${btn("开始变式训练","begin","",true)}</div>`;
+    }else if(p.phase==="done"){
+      const e=store.events.filter(e=>e.source==="variant"&&e.session===p.started&&e.id&&p.ids.includes(e.id));
+      const a=assessment(t);
+      root.innerHTML=`${head}<p class="coach-result">本轮 ${e.filter(correct).length}/${e.length} 正确 · 独立答对 ${e.filter(x=>correct(x)&&!x.hinted).length} 题</p><p>当前诊断：${a.status}。请先口头复述下面的问题，再隔日练一次；同日反复做对不等于长期掌握。</p><label class="coach-note-label" for="coach-note">${esc(t.ask)}（可记录复述，不自动评判）</label><textarea id="coach-note" maxlength="500" rows="3" placeholder="用自己的话记录……">${esc(store.notes[t.id]||"")}</textarea><div class="coach-actions">${btn("保存复述","save-note")}${btn("再练本知识点","start",`data-topic="${t.id}"`)}${btn("去看学习报告","report","",true)}</div>`;
+    }else{
+      const done=p.choice!==null;
+      root.innerHTML=`${head}<p class="coach-muted">${q.level==="transfer"?"迁移挑战 · 换情境/逆向求解":"基础变式 · 改数据或改问法"}</p><h4 class="coach-question" tabindex="-1">${esc(q.question)}</h4><div class="coach-choices" role="group" aria-label="变式选项">${q.options.map((op,i)=>`<button type="button" class="coach-option ${done?(i===q.answer?"is-correct":i===p.choice?"is-wrong":""):""}" data-coach="answer" data-choice="${i}" ${done?"disabled":""}><span>${"ABC"[i]}</span>${esc(op)}</button>`).join("")}</div>
+      ${done?`<div class="coach-feedback ${p.choice===q.answer?"":"wrong"}" role="status"><strong>${p.choice===q.answer?(p.hinted?"答对了（使用了提示）":"独立答对"):"再想想：正确答案 "+esc(q.options[q.answer])}</strong><p>${esc(q.why)}</p>${p.choice!==q.answer?`<p>可能错因：${esc(q.causes[p.choice])}</p>`:""}</div>`:p.hinted?`<div class="coach-feedback" role="status">提示：${esc(t.lesson)}</div>`:""}
+      <div class="coach-actions">${!done&&!p.hinted?btn("需要提示","hint"):""}${done&&p.choice!==q.answer&&t.stage?btn("返回引导实验验证","guide",`data-topic="${t.id}"`):""}${done&&p.choice!==q.answer&&t.lab?btn("去实验台验证规律","lab",`data-topic="${t.id}"`):""}${done?btn(p.index===2?"本轮总结":"下一道变式","next","",true):""}</div>`;
+    }
+  }
+  function reportText(){
+    const b=summary("basic"),c=summary("concept"),today=store.events.filter(e=>!e.imported&&day(e.at)===day(now()));
+    const variants=store.events.filter(e=>e.source==="variant");
+    const lines=["欧姆定律 · 家长学习报告","生成："+new Date().toLocaleString(),
+      `基础题：首次已答 ${b.seen}/${b.total}，首次正确 ${b.first}/${b.seen}；本轮 ${b.current}/${b.currentSeen}。`,
+      `认知题：首次已答 ${c.seen}/${c.total}，首次正确 ${c.first}/${c.seen}；本轮 ${c.current}/${c.currentSeen}。`,
+      `今日实际作答 ${today.length} 次；历史变式 ${variants.length} 次，独立正确 ${variants.filter(e=>correct(e)&&!e.hinted).length} 次，提示后正确 ${variants.filter(e=>correct(e)&&e.hinted).length} 次。`,
+      "说明：原版导入记录时间未知，不计入今日实际作答；首次指现有记录中的首次，不一定是历史首次。同题多次记录不等于掌握。以下为教学线索，非认知或医学评估。",""];
+    for(const {t,a} of priority()){
+      lines.push(`${t.name}｜${a.status}；原题 ${a.originals.length} 次，变式 ${a.variants.length} 次，最近错题后独立通过 ${a.ids.size}/3 种。`);
+      if(a.lastWrong){const q=info(a.lastWrong);lines.push(`最近错题：${q.question}`,`孩子选：${q.options[a.lastWrong.choice]}；正确：${q.options[q.answer]}`,`可能错因：${q.cause||"需核实"}`);}
+      lines.push("家长追问："+t.ask);
+      if(store.notes[t.id])lines.push("孩子复述（未自动评判）："+store.notes[t.id]);
+      lines.push("");
+    }
+    lines.push("下一步：先选优先补练知识点，用微讲课→例题→独立变式→口头复述；隔日再测。不要仅凭总分或一次失误评价孩子。");
+    return lines.join("\n");
+  }
+  function report(){
+    const b=summary("basic"),c=summary("concept"),today=store.events.filter(e=>!e.imported&&day(e.at)===day(now())),variants=store.events.filter(e=>e.source==="variant");
+    const score=(n,d)=>d?`${n}/${d}`:"—";
+    const risks=priority().filter(x=>x.a.tone==="risk");
+    const items=priority().map(({t,a})=>`<article class="coach-report-item"><div class="coach-line"><h3>${esc(t.name)}</h3><span class="coach-state">${a.status}</span></div><p class="coach-muted">原题 ${a.originals.length} 次 · 变式 ${a.variants.length} 次 · 独立通过 ${a.ids.size}/3 种</p>${a.lastWrong?`<p>最近可能错因：${esc(info(a.lastWrong).cause)}</p>`:""}<p>家长追问：${esc(t.ask)}</p>${store.notes[t.id]?`<p>孩子复述（未自动评判）：${esc(store.notes[t.id])}</p>`:""}</article>`).join("");
+    $("coach-report-body").innerHTML=`<p class="coach-muted">生成时间：${esc(new Date().toLocaleString())} · 本浏览器记录，不跨设备自动同步。</p><div class="coach-overview"><div><small>基础题首次正确</small><strong>${score(b.first,b.seen)}</strong><span>已测 ${b.seen}/${b.total}，本轮 ${score(b.current,b.currentSeen)}</span></div><div><small>认知题首次正确</small><strong>${score(c.first,c.seen)}</strong><span>已测 ${c.seen}/${c.total}，本轮 ${score(c.current,c.currentSeen)}</span></div><div><small>今日实际作答</small><strong>${today.length}</strong><span>历史变式独立正确 ${variants.filter(e=>correct(e)&&!e.hinted).length} 次</span></div></div>
+    <div class="coach-lesson"><strong>建议下一步</strong><p>${risks.length?`优先补练：${esc(risks.slice(0,3).map(x=>x.t.name).join("、"))}。`:"目前无待补练的错题证据，先完成未测知识点，继续检验迁移。" } 独立完成变式、口头说明理由，隔日复测。不要把选择题结果当作认知能力判定。</p><p class="coach-muted">变式共 ${variants.length} 次：独立正确 ${variants.filter(e=>correct(e)&&!e.hinted).length} 次，提示后正确 ${variants.filter(e=>correct(e)&&e.hinted).length} 次；原版导入记录时间未知，不计入今日实际作答；首次指现有记录中的首次。</p></div><div class="coach-report-grid">${items}</div>
+    <div class="coach-actions coach-print-hide">${btn("下载文字报告","download","",true)}${btn("复制 / 查看文字报告","copy")}${btn("打印 / 保存为 PDF","print")}</div><div id="coach-copy-box" class="coach-print-hide" hidden><label for="coach-copy-text">文字报告（可长按选择复制）</label><textarea id="coach-copy-text" readonly rows="8"></textarea></div>`;
+  }
+  function refresh(){
+    diag();report();
+    $("coach-storage").textContent=(persistent?"学习记录仅保存在当前浏览器。":"本地保存不可用，刷新可能丢失。")+(notice?" "+notice:"");
+  }
+  function fileDownload(text){
+    const url=URL.createObjectURL(new Blob(["\ufeff"+text],{type:"text/plain;charset=utf-8"}));
+    const a=document.createElement("a");a.href=url;a.download="欧姆定律-家长学习报告.txt";document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1500);
+  }
+  document.getElementById("coach").addEventListener("click",e=>{
+    const el=e.target.closest("button[data-coach]");if(!el||el.disabled)return;
+    const p=store.practice,action=el.dataset.coach,topic=el.dataset.topic;
+    if(action==="start"&&topicBy[topic]){
+      if(p&&p.phase!=="done"&&p.topic!==topic&&!window.confirm("切换知识点？已提交的答题记录会保留，当前未完成的练习将结束。"))return;
+      if(p&&p.phase!=="done"&&p.topic===topic){renderPractice();go("coach-practice");return;}
+      start(topic,assessment(topicBy[topic]).tone==="good");return;
+    }
+    if(action==="diagnosis"){go("coach-diagnosis-section");return;}
+    if(action==="report"){refresh();go("coach-report");return;}
+    if(action==="guide"&&topicBy[topic]?.stage){const stage=topicBy[topic].stage;document.querySelector(`#guide-nav [data-stage="${stage}"]`)?.click();$("guide").scrollIntoView({block:"start"});return;}
+    if(action==="lab"&&topicBy[topic]?.lab){loadLab(topicBy[topic].lab,"用实验台验证这个知识点的例题，再回到变式训练。");return;}
+    if(action==="download"){fileDownload(reportText());return;}
+    if(action==="copy"){const box=$("coach-copy-box"),input=$("coach-copy-text"),text=reportText();box.hidden=false;input.value=text;input.focus();input.select();try{if(navigator.clipboard?.writeText)navigator.clipboard.writeText(text).catch(()=>{});else document.execCommand?.("copy");}catch{}return;}
+    if(action==="print"){const cleanup=()=>document.body.classList.remove("coach-print");document.body.classList.add("coach-print");window.addEventListener("afterprint",cleanup,{once:true});try{window.print();}catch{cleanup();}return;}
+    if(!p)return;
+    if(action==="begin"&&p.phase==="lesson"){p.phase="question";save();renderPractice();rootFocus();return;}
+    if(action==="hint"&&p.phase==="question"&&p.choice===null){p.hinted=true;save();renderPractice();rootFocus();return;}
+    if(action==="answer"&&p.phase==="question"&&p.choice===null){
+      const choice=Number(el.dataset.choice);if(!validChoice(choice))return;
+      p.choice=choice;push("variant",p.ids[p.index],choice,{hinted:p.hinted,session:p.started});save();renderPractice();refresh();$("coach-practice-body").querySelector('[data-coach="next"]')?.focus({preventScroll:true});return;
+    }
+    if(action==="next"&&p.phase==="question"&&p.choice!==null){p.index++;p.choice=null;p.hinted=false;if(p.index===3)p.phase="done";save();renderPractice();rootFocus();return;}
+    if(action==="save-note"&&p.phase==="done"){const input=$("coach-note");if(input){store.notes[p.topic]=input.value.trim().slice(0,500);save();refresh();$("coach-storage").textContent+=(persistent?" 复述已保存。":" 复述已记录在当前页面。");}}
+  });
+  function rootFocus(){$("coach-practice-body").querySelector(".coach-question")?.focus({preventScroll:true});}
+  $("print-notes").addEventListener("click",()=>document.body.classList.remove("coach-print"),true);
+  save();refresh();renderPractice();
+  return{record,restart,conceptState,syncConcept};
+})(challenges,conceptQuestions,quiz.answers,loadExperiment);
 render();
 renderQuiz();
 
@@ -624,8 +876,7 @@ renderQuiz();
   let stage = 'toll';
   let lab = labs[stage];
   let paused = matchMedia('(prefers-reduced-motion: reduce)').matches;
-  let index = 0;
-  let answers = Array(conceptQuestions.length).fill(null);
+  let {index,answers} = coach.conceptState();
 
   const value = (number, digits = 4) => Number.isFinite(number) ? Number(number.toFixed(digits)).toString() : '∞';
   const button = (label, action, disabled = false, style = '') => `<button type="button" class="guide-button ${style}" data-action="${action}" ${disabled ? 'disabled' : ''}>${label}</button>`;
@@ -897,7 +1148,7 @@ renderQuiz();
     if (!question) {
       const score = answers.filter((answer, i) => answer === conceptQuestions[i].answer).length;
       deck.innerHTML = `<h3 id="concept-question" tabindex="-1">答对 ${score} / ${conceptQuestions.length} 题</h3>
-        <p>用自己的话说说：同样多接一个电阻，串联和并联为什么会得到不同的结果？</p>${button('再做一轮','repeat',false,'strong')}`;
+        <p>用自己的话说说：同样多接一个电阻，串联和并联为什么会得到不同的结果？</p>${button('再做一轮','repeat',false,'strong')}<a class="coach-quick-link" href="#coach-diagnosis-section">看错因与变式 →</a>`;
       return;
     }
     const chosen = answers[index];
@@ -914,6 +1165,8 @@ renderQuiz();
     const { action, choice } = target.dataset;
     if (choice !== undefined && answers[index] === null) {
       answers[index] = Number(choice);
+      coach.record("concept",index,answers[index]);
+      coach.syncConcept(index,answers);
       renderConcept();
       deck.querySelector('[data-action="next-question"]').focus({preventScroll:true});
       return;
@@ -926,9 +1179,11 @@ renderQuiz();
     }
     if (action === 'next-question') index++;
     if (action === 'repeat') {
+      coach.restart('concept');
       index = 0;
       answers = Array(conceptQuestions.length).fill(null);
     }
+    coach.syncConcept(index,answers);
     renderConcept();
     byId('concept-question').focus();
   });
